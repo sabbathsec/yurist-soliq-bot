@@ -1,0 +1,19 @@
+# Maxfiy kalitlar: HECH QACHON commit qilinmasin
+.env
+.env.*
+!.env.example
+
+# Virtual muhit
+.venv/
+venv/
+
+# Python keshi
+__pycache__/
+*.pyc
+
+# Bot ishlash ma'lumotlari (kunlik limit)
+data/
+
+# Tizim fayllari
+.DS_Store
+Thumbs.db

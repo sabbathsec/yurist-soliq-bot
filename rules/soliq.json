@@ -1,0 +1,36 @@
+{
+  "last_updated": "2026-11-29",
+  "izoh": "Qiymatlar web manbalaridan olingan. 'MA'LUMOT YO'Q' bo'lgan joylarni bot o'zi to'qimaydi. Har bir qiymatni soliq.uz dan oxirgi marta tekshiring.",
+  "items": [
+    {
+      "nomi": "QQS hisoboti (oylik)",
+      "kim_uchun": "QQS to'lovchilar",
+      "muddat": "Hisobot davridan keyingi oyning 20-sanasigacha",
+      "misol": "Oktabr 2025 uchun hisobot muddati 20-noyabr 2025 bo'lgan",
+      "kechiktirish_jarimasi": "MA'LUMOT YO'Q: aniq summa topilmadi, soliq.uz dan tekshiring",
+      "manba": "https://gov.uz/oz/soliq/news/view/194140 va https://buxgalter.uz/oz/publish/doc/text199008_soliq_hisoboti_uz_vaqtida_taqdim_etilmaganda_qachon_jarimaga_tortishlari_mumkin"
+    },
+    {
+      "nomi": "Hisobot topshirmaslik uchun jarima (umumiy qoida)",
+      "kim_uchun": "Barcha soliq to'lovchilar",
+      "muddat": "Jarima hisobot muddati o'tgandan keyin qo'llaniladi",
+      "kechiktirish_jarimasi": "Yakka tartibdagi tadbirkor uchun BHMning 1 baravari; mikrofirma yoki kichik korxona rahbari uchun 3 baravari; boshqa yuridik shaxs rahbari uchun 10 baravari. BHM summasi: MA'LUMOT YO'Q, soliq.uz dan tekshiring",
+      "ozod_bo'lish": "Birinchi marta bo'lsa, hisobot aniqlangan kundan 30 kun ichida topshirilib, zarar qoplansa, jarimadan ozod qilinishi mumkin",
+      "manba": "https://buxgalter.uz/oz/publish/doc/text199008_soliq_hisoboti_uz_vaqtida_taqdim_etilmaganda_qachon_jarimaga_tortishlari_mumkin (MJtK 175 va 271-moddalar)"
+    },
+    {
+      "nomi": "Yakka tartibdagi tadbirkor soliq deklaratsiyasi",
+      "kim_uchun": "Yakka tadbirkorlar",
+      "muddat": "MA'LUMOT YO'Q: topilmadi, soliq.uz dan tekshiring",
+      "kechiktirish_jarimasi": "MA'LUMOT YO'Q",
+      "manba": "https://gov.uz/oz/soliq"
+    },
+    {
+      "nomi": "Ijtimoiy soliq (badal) hisoboti",
+      "kim_uchun": "Xodimi bor tadbirkorlar",
+      "muddat": "MA'LUMOT YO'Q: topilmadi, soliq.uz dan tekshiring",
+      "kechiktirish_jarimasi": "MA'LUMOT YO'Q",
+      "manba": "https://gov.uz/oz/soliq"
+    }
+  ]
+}
